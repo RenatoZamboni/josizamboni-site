@@ -1,0 +1,4 @@
+# Site estático, sem etapa de build.
+# A pasta "public" é exatamente o que vai ao ar.
+[build]
+  publish = "public"
