@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Josi Zamboni · Mentoria de vida e carreira</title>
+<title>Josi Zamboni · Mentoria de carreira e vida</title>
+<meta name="claude:search" content="Site de uma página para a mentoria de carreira e vida de Josi Zamboni, para mulheres em novos ciclos. Fundo branco-quartzo, verde profundo, foto dela e uma árvore em traços. Mostra o programa, a sessão avulsa, as rodas, quem ela é e as perguntas frequentes, com contato pelo WhatsApp.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Mentoria de vida e carreira com olhar de headhunter, para mulheres profissionais em novos ciclos. Psicologia, olhar sistêmico e mais de 20 anos em RH e executive search. Online e em São Paulo.">
+<meta name="description" content="Mentoria de carreira e vida para mulheres em novos ciclos. Mais de 20 anos em RH e executive search, formação em Psicologia e olhar sistêmico. Online e em São Paulo.">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfaf8">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121816">
-<meta property="og:title" content="Josi Zamboni · Mentoria de vida e carreira">
-<meta property="og:description" content="Mentoria de vida e carreira com olhar de headhunter, para mulheres profissionais em novos ciclos.">
+<meta property="og:title" content="Josi Zamboni · Mentoria de carreira e vida">
+<meta property="og:description" content="Mentoria de carreira e vida para mulheres em novos ciclos.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="josi.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +18,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Hanken+Grotesk:ital,wght@0,300..800;1,300..800&display=swap">
 <style>
 /* ============================================================
-   Site da Josi Zamboni · versão 2
+   Site da Josi Zamboni · versão 3 (repaginada de 31/12/2026 sobre a v2)
    Conceito: base branco-quartzo, grafite e um verde profundo só nos detalhes.
    A árvore (símbolo dela) é o fio: marca no cabeçalho, cresce na seção das três lentes
    (raízes, tronco e copa) e assina o fim da página. O anel do cabeçalho se fecha
@@ -75,8 +76,10 @@
   color-scheme:dark}
 
 /* DEPOIMENTOS: enquanto a pessoa não autorizar, o card dela fica com data-autorizacao="pendente".
-   Para publicar escondendo os pendentes, troque "flex" por "none" na linha abaixo. */
-.dep[data-autorizacao="pendente"]{display:flex}
+   Os pendentes ficam escondidos. Quando alguém autorizar, troque "pendente" por "ok" no card dela. */
+.dep[data-autorizacao="pendente"]{display:none}
+/* sem nenhum card autorizado, some também a grade e a dica "deslize" */
+.deps:not(:has(.dep:not([data-autorizacao="pendente"]))),.deps:not(:has(.dep:not([data-autorizacao="pendente"])))+.deps-hint{display:none!important}
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%;overflow-x:clip}
@@ -362,7 +365,7 @@ footer.site .disc{max-width:48rem}
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Josi Zamboni, início da página">
       <svg class="mark" aria-hidden="true"><use href="#arvore"/></svg>
-      <span><b>Josi Zamboni</b><small>Mentoria de vida e carreira</small></span>
+      <span><b>Josi Zamboni</b><small>Mentoria de carreira e vida</small></span>
     </a>
     <nav class="nav" aria-label="Seções">
       <a href="#para-quem">Para quem é</a>
@@ -382,15 +385,15 @@ footer.site .disc{max-width:48rem}
   <section class="hero" id="inicio">
     <div class="wrap grid">
       <div class="stack">
-        <p class="eyebrow up" style="--d:.05s">Mentoria de vida e carreira com olhar de headhunter</p>
+        <p class="eyebrow up" style="--d:.05s">Mentoria de carreira e vida para mulheres em novos ciclos</p>
         <h1 class="up" style="--d:.15s">Você chegou longe. O próximo ciclo <em>começa com você.</em></h1>
-        <p class="lede up" style="--d:.3s">Para mulheres profissionais em novos ciclos: na carreira, na família, na vida. Um acompanhamento para entender o que este momento está pedindo e sair com um próximo passo claro.</p>
+        <p class="lede up" style="--d:.3s">Uma mudança de carreira, uma decisão importante, os filhos crescendo, um recomeço. Juntas, a gente entende o que este momento está pedindo, na carreira e na vida, e você sai com um próximo passo claro.</p>
         <div class="btns up" style="--d:.42s">
           <a class="btn solid" href="https://wa.me/5511973382563?text=Oi%2C%20Josi!%20Vim%20pelo%20site%20e%20quero%20agendar%20a%20conversa%20inicial." target="_blank" rel="noopener">Agendar a conversa inicial <svg class="arr" aria-hidden="true"><use href="#arr"/></svg></a>
           <a class="btn" href="#programa">Conhecer o Programa</a>
         </div>
         <p class="note up" style="--d:.5s">A conversa inicial tem 20 minutos e é gratuita.</p>
-        <p class="lentes-line up" style="--d:.6s"><span>Psicologia</span><span>Olhar sistêmico</span><span>Mais de 20 anos em RH e executive search</span></p>
+        <p class="lentes-line up" style="--d:.6s"><span>Mais de 20 anos em RH e executive search</span><span>Formada em Psicologia</span><span>Olhar sistêmico</span></p>
       </div>
       <figure class="visual up" style="--d:.25s; margin:0">
         <div class="portrait"><img src="josi.jpg" width="1179" height="1180" alt="Josi Zamboni sorrindo, de casaco vermelho, ao ar livre" fetchpriority="high"></div>
@@ -406,6 +409,7 @@ footer.site .disc{max-width:48rem}
       <ul class="signs">
         <li class="rv" style="--d:.05s">A carreira deu certo, mas já não faz sentido, e você não sabe para onde ir.</li>
         <li class="rv" style="--d:.1s">Uma transição, um desligamento, a aposentadoria chegando ou a vontade de empreender.</li>
+        <li class="rv" style="--d:.12s">Uma entrevista importante, um cargo novo, e a dúvida de como se posicionar e contar a sua história.</li>
         <li class="rv" style="--d:.15s">Os 50 chegando, ou chegados, e a sensação de que ainda há muito por florescer.</li>
         <li class="rv" style="--d:.2s">Os filhos crescendo, o casamento mudando, o papel de madrasta, a relação com pai e mãe.</li>
         <li class="rv" style="--d:.25s">Uma perda, um luto, um projeto que acabou.</li>
@@ -419,7 +423,7 @@ footer.site .disc{max-width:48rem}
     <div class="wrap">
       <p class="eyebrow rv">Por que comigo</p>
       <h2 class="rv measure">Três lentes que quase nunca andam juntas</h2>
-      <p class="lede rv" style="margin-top:1.2rem">Há muita gente boa em cada uma delas. O raro é encontrar as três no mesmo olhar, para a sua vida e para a sua carreira.</p>
+      <p class="lede rv" style="margin-top:1.2rem">Há muita gente boa em cada uma delas. O raro é encontrar as três no mesmo olhar, para a sua carreira e para a sua vida.</p>
       <div class="lenses">
         <svg class="tree" id="tree" viewBox="0 0 200 200" role="img" aria-label="Uma árvore desenhada em traços: a copa, o tronco e as raízes">
           <g class="raizes">
@@ -503,7 +507,7 @@ footer.site .disc{max-width:48rem}
             <li>Acompanhamento pelo WhatsApp entre os encontros</li>
           </ul>
           <div class="cond">
-            <p>Investimento e condições na conversa inicial. Vagas limitadas por mês.</p>
+            <p>Poucas vagas por ciclo, para o acompanhamento ser próximo. Investimento e condições na conversa inicial.</p>
             <div class="btns">
               <a class="btn solid" href="https://wa.me/5511973382563?text=Oi%2C%20Josi!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20Programa%20Novo%20Ciclo." target="_blank" rel="noopener">Agendar a conversa inicial <svg class="arr" aria-hidden="true"><use href="#arr"/></svg></a>
             </div>
@@ -521,7 +525,7 @@ footer.site .disc{max-width:48rem}
         <article class="offer rv">
           <p class="meta">1 encontro de 90 minutos</p>
           <h3>Sessão de Clareza</h3>
-          <p>Para olhar uma decisão ou um momento específico, com foco em carreira ou no olhar sistêmico. Você escolhe.</p>
+          <p>Para uma questão pontual. Pode ser carreira: uma entrevista, uma proposta, como se portar num novo ambiente corporativo. Ou um momento da vida, com o olhar sistêmico. Você escolhe.</p>
           <div class="foot">
             <p class="s">Online ou presencial em São Paulo. Valor na conversa inicial.</p>
             <a class="link" href="https://wa.me/5511973382563?text=Oi%2C%20Josi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20Sess%C3%A3o%20de%20Clareza." target="_blank" rel="noopener">Quero saber mais <svg class="arr" aria-hidden="true"><use href="#arr"/></svg></a>
@@ -530,16 +534,16 @@ footer.site .disc{max-width:48rem}
         <article class="offer rv" style="--d:.1s">
           <p class="meta">Em grupo</p>
           <h3>Rodas Desfrute</h3>
-          <p>Encontros para mulheres sobre ciclos, origens e escolhas. Um jeito de conhecer o meu trabalho em boa companhia.</p>
+          <p>Encontros em grupo, só para mulheres, sobre ciclos, origens e escolhas. Um jeito de conhecer o meu trabalho em boa companhia.</p>
           <div class="foot">
-            <p class="s">Online e presenciais em São Paulo. Próximas datas em breve.</p>
+            <p class="s">Online e presenciais em São Paulo. Peça para ser avisada da próxima.</p>
             <a class="link" href="https://wa.me/5511973382563?text=Oi%2C%20Josi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20pr%C3%B3xima%20Roda%20Desfrute." target="_blank" rel="noopener">Avisar da próxima roda <svg class="arr" aria-hidden="true"><use href="#arr"/></svg></a>
           </div>
         </article>
         <article class="offer rv" style="--d:.2s">
           <p class="meta">Palestras e vivências</p>
           <h3>Empresas e grupos</h3>
-          <p>Carreira e novos ciclos, mulheres 50+ no trabalho, liderança com empatia e pré-aposentadoria.</p>
+          <p>Para empresas e grupos de mulheres: carreira e novos ciclos, mulheres 50+ no trabalho e pré-aposentadoria.</p>
           <div class="foot">
             <p class="s">Formato e proposta sob medida.</p>
             <a class="link" href="https://wa.me/5511973382563?text=Oi%2C%20Josi!%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20uma%20palestra%20ou%20viv%C3%AAncia." target="_blank" rel="noopener">Fale comigo <svg class="arr" aria-hidden="true"><use href="#arr"/></svg></a>
@@ -577,7 +581,7 @@ footer.site .disc{max-width:48rem}
       <div class="proof">
         <div class="num rv">43<small>recomendações no LinkedIn, de 2008 a 2026</small></div>
         <div class="stack">
-          <h2 class="rv">Técnica de headhunter, cuidado de verdade.</h2>
+          <h2 class="rv">Leitura de perfil e cuidado de verdade.</h2>
           <p class="lede rv">Foram escritas por profissionais que eu entrevistei e contratei, por colegas e por gestores. A palavra que mais se repete nelas é <span class="word">humana</span>.</p>
           <div class="chips rv" aria-label="O que mais aparece nas recomendações">
             <span class="chip hi">humana</span><span class="chip">escuta</span><span class="chip">leitura de perfil</span><span class="chip">desenvolvimento de pessoas</span><span class="chip">recrutamento executivo</span>
@@ -668,7 +672,7 @@ footer.site .disc{max-width:48rem}
         </div>
         <div class="q">
           <h3><button type="button" aria-expanded="false" aria-controls="a7" id="q7">Como eu pago?<span class="pm" aria-hidden="true"></span></button></h3>
-          <div class="a" id="a7" role="region" aria-labelledby="q7"><div><p>Combinamos a forma de pagamento e as condições na conversa inicial.</p></div></div>
+          <div class="a" id="a7" role="region" aria-labelledby="q7"><div><p>Por Pix ou cartão. Os valores e as condições a gente combina na conversa inicial.</p></div></div>
         </div>
         <div class="q">
           <h3><button type="button" aria-expanded="false" aria-controls="a8" id="q8">O que eu contar fica entre nós?<span class="pm" aria-hidden="true"></span></button></h3>
@@ -695,7 +699,7 @@ footer.site .disc{max-width:48rem}
 <footer class="site">
   <div class="wrap">
     <div class="row">
-      <p>Josi Zamboni · Mentoria de vida e carreira · Formada em Psicologia · São Paulo</p>
+      <p>Josi Zamboni · Mentoria de carreira e vida para mulheres · Formada em Psicologia · São Paulo</p>
       <nav aria-label="Redes">
         <a href="https://www.instagram.com/josiczamboni/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.linkedin.com/in/jzamboni" target="_blank" rel="noopener">LinkedIn</a>
@@ -703,7 +707,7 @@ footer.site .disc{max-width:48rem}
       </nav>
     </div>
     <p class="disc">A mentoria é um processo de autoconhecimento e de decisão. Não substitui psicoterapia nem acompanhamento médico. A mentoria é independente dos processos seletivos que conduzo: não faço indicação nem recolocação.</p>
-    <p>© 2026 Josi Zamboni</p>
+    <p>© 2027 Josi Zamboni</p>
   </div>
 </footer>
 
